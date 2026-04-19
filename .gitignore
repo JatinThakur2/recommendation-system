@@ -1,0 +1,34 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Build / packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE / editor files
+.vscode/
+.idea/
+.DS_Store
+
+# Data and generated outputs
+data/ml-100k/
+models/*.pkl
+models/*.joblib
+models/*.pt
+models/*.pth
+eda_plots.png
+
+# Logs
+*.log
